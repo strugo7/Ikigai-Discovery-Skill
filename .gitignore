@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+/dashboard.html
+skills/ikigai-discovery/assets/control-center/fonts/signature.woff2
+skills/ikigai-discovery/assets/control-center/fonts/Ikigai-Signature-Latin.woff

@@ -1,0 +1,54 @@
+{
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Help me explore my Ikigai, one question at a time.",
+      "Help me compare two career directions using examples from my life.",
+      "Help me turn my Ikigai reflections into a personal map."
+    ],
+    "developerName": "Ofek Strugo",
+    "displayName": "Ikigai Discovery",
+    "logo": "./assets/icon.png",
+    "longDescription": "Explore purpose and career direction through a guided conversation, real experiences, thought experiments, and practical tests. Create a personalized Ikigai map and career dashboard, then optionally set up a continuing career companion using your own approved records and connections.",
+    "shortDescription": "Guided self-discovery"
+  },
+  "name": "ikigai-discovery",
+  "version": "1.3.1",
+  "description": "Guided self-discovery, personalized Ikigai and career dashboards, plus an optional career companion built on the user's own records.",
+  "author": {
+    "name": "Ofek Strugo",
+    "email": "107148018+strugo7@users.noreply.github.com"
+  },
+  "keywords": [
+    "ikigai",
+    "self-discovery",
+    "career exploration",
+    "reflection",
+    "career planning",
+    "career dashboard",
+    "job search"
+  ],
+  "homepage": "https://github.com/strugo7/Ikigai-Discovery-Skill",
+  "repository": "https://github.com/strugo7/Ikigai-Discovery-Skill",
+  "license": "MIT",
+  "skills": "./skills",
+  "extensions": {
+    "com.openai": {
+      "review": {
+        "prompts": [
+          "Help me explore my Ikigai, one question at a time.",
+          "אני מתלבט בין הדרכה לפיתוח. עזור לי להשוות לפי דוגמאות מהחיים שלי.",
+          "Create a provisional Ikigai map from the experiences I have shared.",
+          "Update my existing master record and synchronize my connected private control center."
+        ]
+      },
+      "publication": {
+        "release_notes": "Adds explicit read/write and external-access annotations to the optional control-center MCP template and includes review prompts. Core discovery and career companion workflows are unchanged."
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ikigai | Career Compass</title>
+<style>
+/* Embedded project typography, with Noto Sans for reading. */
+__FONTS__
+:root{--paper:#f6f3eb;--ink:#30332a;--muted:#64665d;--line:#e4e1d7;--brick:#bc4d32;--sage:#87967f;--gold:#c8a866;--dark:#484e44}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 CompassText,Arial,sans-serif;padding:clamp(12px,2.5vw,38px);max-width:1500px;margin:auto}
+h1,h2,h3,p{margin:0}h1,h2,nav a,.display{font-family:Signature,CompassText,serif;font-weight:400;line-height:1.3}h1{font-size:2.3rem}h2{font-size:1.55rem}h3{font-size:1.08rem}a{color:var(--brick)}button,a{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+header,.panel{background:#fff;border:1px solid var(--line);border-radius:18px}header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 22px;min-height:75px;margin-bottom:18px;flex-wrap:wrap}
+nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}nav a{font-size:1.18rem;color:var(--ink);text-decoration:none;padding:7px 0;border-bottom:2px solid transparent}nav a[aria-current=true]{border-color:var(--brick);color:var(--brick)}
+.panel{padding:20px;min-width:0}.layout{display:grid;grid-template-columns:minmax(210px,1fr) minmax(0,2.4fr) minmax(225px,1fr);gap:18px;align-items:start}.stack{display:grid;gap:18px}.soft,.notice{background:#f1eee4;border-radius:12px;padding:14px;margin-top:14px}.muted,small{color:var(--muted)}small{font-size:.88rem;display:block}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.chip,.tag{border-radius:20px;background:#e8e9df;padding:4px 11px;font-size:.88rem}.tag{display:inline-block}.row{display:flex;align-items:center;justify-content:space-between;gap:9px}.wheel{width:100%;display:block;margin:10px auto;max-height:390px}.wheel g{cursor:pointer}.wheel g:focus{outline:none}.wheel g:focus path,.wheel g.selected path{stroke:#282c24;stroke-width:2}.legend{display:flex;gap:8px 14px;justify-content:center;flex-wrap:wrap;font-size:.85rem}.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:5px}.list{display:grid;gap:10px;margin-top:12px}.item{border-top:1px solid var(--line);padding:12px 0}.item p{margin-top:5px}.primary,.outline{display:inline-block;border-radius:9px;padding:8px 14px;text-decoration:none;border:1px solid var(--line);background:white;color:var(--ink)}.primary{background:var(--brick);color:white;border-color:var(--brick)}.full{padding:clamp(18px,3vw,40px)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:18px}.grid .panel{background:#faf9f5}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.status{background:#f2e7cb;color:#6d531d}.status.closed{background:#f2dcd6;color:#933d26}.status.done{background:#dce6d5;color:#365334}details{padding:9px 0;border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600}footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:.85rem;margin:18px 4px}.hidden,[hidden]{display:none!important}.empty{padding:24px 0;color:var(--muted)}
+@media(max-width:980px){.layout{grid-template-columns:1fr 2fr}.last{grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.layout,.last{grid-template-columns:1fr}.stack{display:contents}.layout>.stack>.panel{min-width:0}.profile{order:0}.map{order:1}.jobs-mini{order:2}.tracks{order:3}.extra{order:4}header{gap:8px}nav{width:100%;justify-content:space-around;gap:7px}.panel{padding:15px}.wheel{max-height:300px}}
+@media print{body{background:white;padding:0}header,nav,footer,.actions{display:none}.panel{break-inside:avoid}.layout{display:block}.stack{display:block}.panel{margin-bottom:10px}}
+</style></head><body>
+<header><h1 class="display" id="brand">המצפן המקצועי שלי</h1><nav id="nav" aria-label="ניווט"></nav><a id="master" class="outline" hidden>מסמך האב</a></header>
+<main id="content" aria-live="polite"></main><footer id="foot"></footer>
+<script id="snapshot" type="application/json">__SNAPSHOT__</script>
+<script>
+'use strict';
+const labels={he:{home:'המצפן שלי',jobs:'מועמדויות',cvs:'קורות חיים',purpose:'תכלית אפשרית',map:'האיקיגאי שלי',circles:['מה אני אוהב','במה אני טוב','מה חשוב לי לשנות','על מה ישלמו לי'],strengths:'חוזקות וראיות',challenges:'אתגרים',values:'ערכים',conditions:'תנאים להצלחה',tracks:'מסלולים מקצועיים',master:'מסמך האב',updated:'עודכן',none:'טרם תועד',evidence:'בסיס למסקנה',pending:'ממתינה לתשובה',all:'כל המועמדויות',open:'פתיחה',download:'הורדה',feedback:'משוב',next:'הצעד הבא',gaps:'פערים',fit:'ראיות להתאמה',snapshot:'תמונת מצב',saved:'נשמרה',submitted:'נשלחה'},en:{home:'My compass',jobs:'Applications',cvs:'Resumes',purpose:'Possible purpose',map:'My Ikigai',circles:['What I love','What I can do','Needs I care about','Potential paid value'],strengths:'Strengths and evidence',challenges:'Development areas',values:'Values',conditions:'Success conditions',tracks:'Career directions',master:'Master record',updated:'Updated',none:'Not recorded',evidence:'Evidence',pending:'Awaiting response',all:'Applications',open:'Open',download:'Download',feedback:'Feedback',next:'Next step',gaps:'Gaps',fit:'Evidence of fit',snapshot:'Snapshot',saved:'Saved',submitted:'Submitted'}};
+let data=JSON.parse(document.getElementById('snapshot').textContent),lang=data.language==='he'?'he':'en',tab='home';
+const el=(tag,txt,cls)=>{let n=document.createElement(tag);if(txt!=null)n.textContent=String(txt);if(cls)n.className=cls;return n};
+const add=(parent,...nodes)=>{nodes.forEach(n=>parent.append(n));return parent};
+const list=x=>Array.isArray(x)?x:[];
+function safe(url){if(typeof url==='string' && /^\/api\/file\/[a-f0-9]{64}$/.test(url) && /^https?:$/.test(location.protocol))return url;try{let u=new URL(url);return u.protocol==='https:'&&!u.username&&!u.password?u.href:''}catch{return ''}}
+function link(url,title){let a=el('a',title,'outline');let href=safe(url);if(href){a.href=href;a.target='_blank';a.rel='noopener noreferrer'}else a.hidden=true;return a}
+function panel(title,cls=''){return add(el('section',null,'panel '+cls),el('h2',title))}
+function chips(items){let box=el('div',null,'chips');list(items).forEach(x=>box.append(el('span',x,'chip')));return box}
+function evidence(items,title){let p=panel(title,'extra');list(items).forEach(x=>{let d=el('details');add(d,el('summary',x.title),el('small',x.status||''),el('p',x.detail||x.evidence||''));p.append(d)});return p}
+const colors=['#bc4d32','#484e44','#87967f','#c8a866'];
+function wheel(t){let p=panel(t.map,'map'),svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 360 360');svg.setAttribute('class','wheel');svg.setAttribute('aria-label',t.map);
+let detail=el('div',data.summary||t.none,'notice'),items=list(data.petals);
+if(!items.length){items=list(data.ikigai?Object.values(data.ikigai).flat():[]).map(label=>({label,level:1,info:t.none}))}
+items.slice(0,16).forEach((item,i)=>{let count=Math.min(items.length,16),angle=360/count,group=document.createElementNS(svg.namespaceURI,'g');let r=[100,122,145][Math.max(0,Math.min(2,(Number(item.level)||1)-1))],a=(angle/2-2)*Math.PI/180,x=r*Math.sin(a),y=-r*Math.cos(a);
+group.setAttribute('transform','translate(180 180) rotate('+(i*angle)+')');group.setAttribute('tabindex','0');group.setAttribute('role','button');group.setAttribute('aria-label',item.label||'');let path=document.createElementNS(svg.namespaceURI,'path');path.setAttribute('d','M -5 -38 L '+(-x)+' '+y+' Q 0 '+(-r-6)+' '+x+' '+y+' L 5 -38 Z');path.setAttribute('fill',colors[Math.min(3,Math.floor(i*4/count))]);group.append(path);
+let select=()=>{svg.querySelectorAll('g').forEach(n=>n.classList.remove('selected'));group.classList.add('selected');detail.textContent=(item.label||'')+' · '+(item.info||t.none)};group.addEventListener('click',select);group.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();select()}});svg.append(group)});
+let center=document.createElementNS(svg.namespaceURI,'circle');center.setAttribute('cx','180');center.setAttribute('cy','180');center.setAttribute('r','34');center.setAttribute('fill','#fff');svg.append(center);
+let ct=document.createElementNS(svg.namespaceURI,'text');ct.setAttribute('x','180');ct.setAttribute('y','185');ct.setAttribute('text-anchor','middle');ct.textContent=lang==='he'?'תכלית':'Purpose';svg.append(ct);p.append(svg);
+let legend=el('div',null,'legend');t.circles.forEach((x,i)=>{let span=el('span'),dot=el('i');dot.style.background=colors[i];add(legend,add(span,dot,document.createTextNode(x)))});add(p,legend,detail);
+let choices=el('div',null,'chips');items.slice(0,16).forEach(item=>{let b=el('button',item.label,'chip');b.type='button';b.addEventListener('click',()=>{detail.textContent=(item.label||'')+' · '+(item.info||t.none)});choices.append(b)});p.append(choices);
+if(data.ikigai)for(let [i,k] of ['love','good','needs','paid'].entries()){let block=el('div',null,'soft');add(block,el('strong',t.circles[i]),chips(data.ikigai[k]));p.append(block)}
+return p}
+function render(){let t=labels[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='he'?'rtl':'ltr';document.getElementById('brand').textContent=lang==='he'?'המצפן המקצועי שלי':'My Career Compass';let nav=document.getElementById('nav');nav.replaceChildren();for(let k of ['home','jobs','cvs']){let a=el('a',t[k]);a.href='#'+k;a.setAttribute('aria-current',String(tab===k));nav.append(a)}
+let master=document.getElementById('master'),url=safe(data.masterUrl);master.hidden=!url;if(url){master.href=url;master.textContent=t.master;master.target='_blank';master.rel='noopener noreferrer'}
+let main=document.getElementById('content');main.replaceChildren();
+if(tab==='home'){let layout=el('div',null,'layout'),right=el('div',null,'stack'),middle=el('div',null,'stack'),last=el('div',null,'stack last');
+let profile=el('section',null,'panel profile');add(profile,el('h1',data.name||t.home),add(el('div',null,'soft'),el('small',t.purpose),el('p',data.purpose||t.none)));right.append(profile);
+for(let k of ['values','conditions']){let p=panel(t[k],'extra');p.append(chips(data[k]));right.append(p)}
+middle.append(wheel(t));let tracks=panel(t.tracks,'tracks');list(data.tracks).forEach(x=>{let d=el('details');add(d,el('summary',x.title),el('small',list(x.keywords).join(' · ')));for(let [k,v] of [['fit',x.fit],['gaps',x.gaps],['next',x.next]])if(v)add(d,el('strong',t[k]),el('p',v));tracks.append(d)});middle.append(tracks);
+let jobs=panel(t.jobs,'jobs-mini');list(data.applications).slice(0,3).forEach(x=>jobs.append(add(el('div',null,'item'),el('strong',x.company),el('small',x.role))));let a=el('a',t.all,'primary');a.href='#jobs';jobs.append(a);last.append(jobs,evidence(data.strengths,t.strengths),evidence(data.challenges,t.challenges));add(layout,right,middle,last);main.append(layout)
+}else{let p=el('section',null,'panel full');p.append(el('h1',t[tab]));let grid=el('div',null,'grid');let entries=tab==='jobs'?list(data.applications):list(data.cvs);
+entries.forEach(x=>{let card=el('article',null,'panel');add(card,el('h3',tab==='jobs'?x.company:(x.track||x.title||x.filename)));
+if(tab==='jobs'){add(card,el('p',x.role),el('span',x.status||t.none,'tag status'),el('small',x.applied||x.date||''));if(x.feedback)add(card,el('strong',t.feedback),el('p',x.feedback));card.append(link(x.url,t.open))}
+else{add(card,el('p',x.filename||''),el('small',x.version||''));card.append(link(x.fileId?'/api/file/'+x.fileId:x.url,t.download));if(x.fileId){let b=el('button',lang==='he'?'תצוגה מקדימה':'Preview','outline');b.type='button';b.addEventListener('click',()=>{let a=document.createElement('a');a.href='/api/file/'+x.fileId+'?preview=1';a.target='_blank';a.rel='noopener noreferrer';a.click()});card.append(b)}}grid.append(card)});
+if(!entries.length)grid.append(el('p',t.none,'empty'));p.append(grid);main.append(p)}
+document.getElementById('foot').textContent=t.updated+' · '+(data.date||t.snapshot)}
+function route(){let h=location.hash.slice(1);tab=['home','jobs','cvs'].includes(h)?h:'home';render()}
+window.addEventListener('hashchange',route);route();
+// Hosted Sites refreshes from the authenticated server. Offline files retain the embedded snapshot.
+if(location.protocol==='https:'||location.protocol==='http:'){
+let lastRevision=-1;let refresh=async()=>{try{let r=await fetch('/api/dashboard',{cache:'no-store'});if(r.ok&&r.headers.get('content-type')?.includes('json')){let d=await r.json();if(d.data&&d.revision!==lastRevision){lastRevision=d.revision;data=d.data;lang=data.language==='he'?'he':'en';render()}}}catch{}};
+refresh();setInterval(()=>{if(!document.hidden)refresh()},60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()})
+}
+</script></body></html>

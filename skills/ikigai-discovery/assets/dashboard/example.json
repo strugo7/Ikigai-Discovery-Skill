@@ -1,0 +1,34 @@
+{
+  "language": "en",
+  "date": "2026-01-01",
+  "status": "Preliminary — fictional example",
+  "summary": "Enjoys practical learning and helping others understand complex tools.",
+  "purpose": "Help people build confidence through practical knowledge.",
+  "ikigai": {
+    "love": ["Teaching beginners", "Building small useful projects"],
+    "good": ["Explaining concepts using examples"],
+    "needs": ["Accessible technical education"],
+    "paid": ["Training roles — demand not yet verified"]
+  },
+  "interests": ["Education", "Technology"],
+  "values": ["Autonomy", "Learning", "Contribution"],
+  "strengths": [{"title": "Teaching", "detail": "Reported helping classmates understand a topic.", "status": "Reported experience"}],
+  "challenges": [{"title": "Project completion", "detail": "Test smaller milestones with a review date.", "status": "Self-assessment"}],
+  "conditions": ["Feedback and manageable projects"],
+  "constraints": ["Work schedule to clarify"],
+  "tracks": [
+    {"title": "Technical training", "keywords": ["Technical Trainer", "Customer Education"], "fit": "Experience explaining tools.", "gaps": "Formal curriculum experience unknown.", "market": "Not researched", "next": "Prepare a small teaching demo.", "horizon": "Test this month"},
+    {"title": "Implementation", "keywords": ["Implementation Specialist"], "fit": "Interest in useful tools.", "gaps": "Independent troubleshooting to test.", "market": "Not researched", "next": "Complete one scoped demo.", "horizon": "Longer-term exploration"}
+  ],
+  "cvs": [{"track": "Technical training", "filename": "Training_CV.pdf", "status": "Proposed — not created", "version": "Not applicable", "url": ""}],
+  "actions": [{"title": "Create ten-minute teaching demo", "detail": "Ask one peer for structured feedback.", "date": "To agree"}],
+  "unknowns": ["What type of daily work is sustainable?"],
+  "connections": [
+    {"title": "Master record", "status": "Not connected", "detail": "Choose one private document.", "url": ""},
+    {"title": "Knowledge center", "status": "Not requested", "detail": "Select relevant files if desired.", "url": ""},
+    {"title": "CV registry", "status": "Missing", "detail": "Review CV before drafting.", "url": ""},
+    {"title": "LinkedIn", "status": "Optional", "detail": "Review with user consent.", "url": ""},
+    {"title": "Job search", "status": "Off", "detail": "On demand; direct links must be verified.", "url": ""}
+  ]
+}
+
